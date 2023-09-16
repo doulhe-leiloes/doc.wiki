@@ -17,4 +17,5 @@
 
 
 ## Diagrama relacional
+![Diagrama em branco](https://github.com/doulhe-leiloes/doc/assets/58919341/d0a42598-f634-474a-9935-6039fda9d52b)
 
