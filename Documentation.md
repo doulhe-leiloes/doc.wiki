@@ -1,3 +1,4 @@
+## Requisitos de software
 | ID   | Título                                                                                             | Descrição                                                                                                                                                                                                                                              | Critério de aceitação                                                           |
 |------|----------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
 | US01 | Como participante, gostaria de poder me cadastrar, para conseguir ter acesso ao sistema            | O participante que não possui uma conta no sistema pode se registrar para criar uma conta.                                                                                                                                                             | Participante deve conseguir criar um perfil no sistema;                         |
@@ -12,3 +13,8 @@
 | US10 | Como participante, gostaria de ser notificado sempre que meu lance suplantar o lance anterior      |                                                                                                                                                                                                                                                        | Leiloeiro deve conseguir adicionar e remover itens de um leilão                 |
 | US11 | Como participante, gostaria de ser notificado sempre que um lance suplantar o meu lance atual      |                                                                                                                                                                                                                                                        |                                                                                 |
 | US12 | Como participante, gostaria de receber a declaração do vencedor quando o tempo para lances acabar. |                                                                                                                                                                                                                                                        |                                                                                 |
+
+
+
+## Diagrama relacional
+
